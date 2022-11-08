@@ -1,0 +1,1 @@
+Nous avons utilisé la convention de nommage de Java : https://google.github.io/styleguide/javaguide.html
